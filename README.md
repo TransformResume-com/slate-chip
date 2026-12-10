@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/slate-chip?ref=github)
 
-![Slate Chip template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25ab4-3180-73ba-b99c-2c13a16b23a7/1796829842075.webp)
+![Slate Chip](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25ab4-3180-73ba-b99c-2c13a16b23a7/1796829842075.webp)
 
 [Download the sample PDF](slate-chip.pdf)
 
