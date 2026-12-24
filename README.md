@@ -14,6 +14,14 @@ A clean one-page resume in a single column for students and recent graduates wit
 - Certificates and languages in columns
 - A4, Open Sans
 
+## Who this is for
+
+A clean one-page resume in a single column for students and recent graduates with little work experience.
+
+## Keywords
+
+Slate Chip resume template, Slate Chip resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
